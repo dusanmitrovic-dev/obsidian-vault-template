@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add PayPal and Ko-fi funding links and badges (#86).
+
 ### Changes
 
 - Sync issue and pull request templates with latest standard (#84).
