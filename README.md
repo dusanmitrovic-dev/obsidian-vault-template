@@ -3,6 +3,8 @@
 # Obsidian Vault Starter Template
 
 [![Obsidian](https://img.shields.io/badge/Made_for-Obsidian-7a3ee8?style=flat-square&logo=obsidian)](https://obsidian.md/)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-7a3ee8?style=flat-square&logo=paypal)](https://paypal.me/dusanmitrovic98)
+[![Support](https://img.shields.io/badge/Support-Ko--fi-7a3ee8?style=flat-square&logo=ko-fi)](https://ko-fi.com/dusanmitrovic)
 [![GitHub release](https://img.shields.io/github/v/release/dusanmitrovic-dev/obsidian-vault-template?style=flat-square&color=7a3ee8)](https://github.com/dusanmitrovic-dev/obsidian-vault-template/releases)
 [![GitHub stars](https://img.shields.io/github/stars/dusanmitrovic-dev/obsidian-vault-template?style=flat-square&color=7a3ee8)](https://github.com/dusanmitrovic-dev/obsidian-vault-template/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/dusanmitrovic-dev/obsidian-vault-template?style=flat-square&color=7a3ee8)](https://github.com/dusanmitrovic-dev/obsidian-vault-template/network)
