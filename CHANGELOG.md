@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-11-30
+
 ### Added
 
 - Add PayPal and Ko-fi funding links and badges (#86).
@@ -90,7 +92,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix task issue template missing commit types (#35).
 - Fix missing closing bracket in bash install script (#40).
 
-[unreleased]: https://github.com/dusanmitrovic-dev/obsidian-vault-template/compare/v0.3.1...HEAD
+[unreleased]: https://github.com/dusanmitrovic-dev/obsidian-vault-template/compare/v0.3.2...HEAD
+[0.3.2]: https://github.com/dusanmitrovic-dev/obsidian-vault-template/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/dusanmitrovic-dev/obsidian-vault-template/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/dusanmitrovic-dev/obsidian-vault-template/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/dusanmitrovic-dev/obsidian-vault-template/compare/v0.1.0...v0.2.0
